@@ -1,0 +1,11 @@
+# tldr
+code for RoCC: Harnessing Raster Operations Pipeline for Efficient Tensor Collective Communication, ISCA 2026
+
+note: I'm graduating in 2026 and I can't guarantee the code will be maintained after that and I don't check issues regularly. A better way to reach me is to email me at yfeng44(at)ucmerced.edu .
+
+# Major code mapping:
+ROP modeling: [rop](https://github.com/Yfeng-44/rocc-src/blob/main/akita/mem/cache/writeback/rop.go)
+Modified binaries and workloads (allreduce, allgather, etc): [workloads](https://github.com/Yfeng-44/rocc-src/tree/main/mgpusim/amd/benchmarks/mccl)
+
+# How to run it
+save this to the go path. Then run in the application directory (e.g., `https://github.com/Yfeng-44/rocc-src/blob/main/mgpusim/amd/benchmarks/mccl/RTMA_AR/RTMA_AR.go`):
